@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://android.com">
+<manifest xmlns:android="https://android.com">
 
     <uses-feature android:name="android.hardware.usb.host" />
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
