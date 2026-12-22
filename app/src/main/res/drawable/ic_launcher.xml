@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Тёмный фон с фирменной зелёной окантовкой -->
+    <path
+        android:fillColor="#12161F"
+        android:pathData="M18,10 h72 a8,8 0 0 1 8,8 v72 a8,8 0 0 1 -8,8 h-72 a8,8 0 0 1 -8,-8 v-72 a8,8 0 0 1 8,-8 z" />
+    <path
+        android:strokeColor="#00E676"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M20,12 h68 a8,8 0 0 1 8,8 v68 a8,8 0 0 1 -8,8 h-68 a8,8 0 0 1 -8,-8 v-68 a8,8 0 0 1 8,-8 z" />
+    <!-- Стилизованный щит и корона Scania -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M54,18 L78,26 L74,52 C71,64 62,70 54,73 C46,70 37,64 34,52 L30,26 Z" />
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M42,32 L46,24 L54,30 L62,24 L66,32 Z" />
+    <!-- Стилизованный силуэт грифона в центре щита -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M45,36 L62,36 L65,42 L58,46 L63,54 L53,62 L44,54 L49,46 L42,42 Z" />
+    <!-- Крупная подпись HUD внизу -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M28,79 h4 v6 h6 v-6 h4 v16 h-4 v-6 h-6 v6 h-4 z M47,79 h4 v12 h6 v-12 h4 v12 c0,3 -2,4 -5,4 h-4 c-3,0 -5,-1 -5,-4 z M66,79 h9 c4,0 6,3 6,8 c0,5 -2,8 -6,8 h-9 z M70,83 v8 h4 c2,0 3,-1 3,-4 c0,-3 -1,-4 -3,-4 z" />
+</vector>
